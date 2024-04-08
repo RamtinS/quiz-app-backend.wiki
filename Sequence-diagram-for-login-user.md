@@ -1,0 +1,3 @@
+![image](https://github.com/RamtinS/quiz-app-backend/assets/112424522/38cb07d3-6040-40ce-ad90-bd54be35a27d)
+
+Upon receiving a login request, the system authenticates and validates the user through the Authentication Service, which generates a JWT token for future requests, then forwards the validated user data and token to the User Repository, and finally responds to the actor with the outcome of the login request along with the JWT token and relevant user data.
